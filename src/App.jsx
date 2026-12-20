@@ -1,18 +1,20 @@
 ﻿import { useEffect, useMemo, useState } from "react";
 
+const image = (name) => `${import.meta.env.BASE_URL}images/${name}`;
 const photos = {
-  hero: "/images/hero-cafe.jpg",
-  interior: "/images/cafe-interior.jpg",
-  latte: "/images/coffee-latte.jpg",
-  matcha: "/images/matcha-drink.jpg",
-  espresso: "/images/espresso.jpg",
-  pastry: "/images/almond-croissant.jpg",
-  sandwich: "/images/sandwich.jpg",
-  flowers: "/images/fresh-flowers.jpg",
-  pour: "/images/coffee-preparation.jpg",
-  cafe: "/images/cafe-atmosphere.jpg",
-  toast: "/images/avocado-toast.jpg",
-  custard: "/images/frozen-custard.jpg",
+  hero: image("hero-cafe.jpg"),
+  interior: image("cafe-interior.jpg"),
+  latte: image("coffee-latte.jpg"),
+  matcha: image("matcha-drink.jpg"),
+  espresso: image("espresso.jpg"),
+  pastry: image("almond-croissant.jpg"),
+  sandwich: image("sandwich.jpg"),
+  flowers: image("fresh-flowers.jpg"),
+  pour: image("coffee-preparation.jpg"),
+  cafe: image("cafe-atmosphere.jpg"),
+  toast: image("avocado-toast.jpg"),
+  custard: image("frozen-custard.jpg"),
+  logo: image("original.png"),
   
 };
 
@@ -187,7 +189,7 @@ function App() {
     <>
       <header className={`nav ${scrolled ? "scrolled" : ""}`}>
         <a className="brand" href="#home" onClick={close}>
-          <img className="brand-logo" src="/images/original.png" alt="Neighbor's Corner logo" />
+          <img className="brand-logo" src={photos.logo} alt="Neighbor's Corner logo" />
           NEIGHBOR'S <span>CORNER</span>
         </a>
         <button
